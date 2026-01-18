@@ -22,7 +22,7 @@ const App = () => {
   const filterOp = (event) => {
     const filter = event.target.value.toLowerCase();
     const filteredCountry = tmpCountry.filter((p) =>
-      p.name.common.toLowerCase().includes(filter)
+      p.name.common.toLowerCase().includes(filter),
     );
     setCountries(filteredCountry);
   };
@@ -46,7 +46,7 @@ const App = () => {
             <h2>{country.name.common}</h2>
             <p>capital: {country.capital}</p>
             <p>area: {country.area}</p>
-            <h3>languages</h3>
+            <h3>languages show</h3>
             <ul>
               {Object.values(country.languages).map((lang) => (
                 <li key={lang}>{lang}</li>
